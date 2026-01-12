@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Acesso do Cliente | Acompanhamento de Processo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+
+</head>
+
+<body>
+
+  <main>
+    <h1>Acesso do Cliente</h1>
+    <p>
+      Utilize o número do processo e o CPF para acompanhar o andamento.
+    </p>
+
+    <form action="/login" method="post">
+
+      <!-- Número do Processo -->
+      <div>
+        <label for="numero_processo">Número do Processo</label><br>
+        <input type="text" id="numero_processo" name="numero_processo" placeholder="0000000-00.0000.0.00.0000" required>
+      </div>
+
+      <br>
+
+      <!-- CPF -->
+      <div>
+        <label for="cpf">CPF</label><br>
+        <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+      </div>
+
+      <br>
+
+      <!-- Botão -->
+      <div>
+        <button type="submit">
+          Entrar
+        </button>
+      </div>
+
+    </form>
+
+    <hr>
+
+    <p>
+      Em caso de dúvidas ou problemas de acesso, entre em contato conosco (Advocacia Cristiano Basílio).
+    </p>
+  </main>
+
+</body>
+
+</html>
